@@ -1,11 +1,11 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="google" content="notranslate" />
-<title>产品功能｜候选审核、评分、起草、发送 · DockJoy</title>
-<meta name="description" content="从待审核区到发送台账：候选先审核再入库，规则评分写清理由，按公司背景起草，人工批准后才发送，发送失败会明确报错。" />
+<title>AI 匹配买家｜AI 海外拓客 CRM · DockJoy</title>
+<meta name="description" content="用 AI 判断产品与海外买家需求是否匹配，先筛出更值得联系的人；AI 匹配与发信规划中，当前开放候选审核与台账。" />
 <link rel="stylesheet" href="assets/css/site.css?v=20261116" />
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
@@ -13,17 +13,17 @@
 <link rel="canonical" href="./product.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="DockJoy" />
-<meta property="og:title" content="产品功能｜候选审核、评分、起草、发送 · DockJoy" />
-<meta property="og:description" content="从待审核区到发送台账：候选先审核再入库，规则评分写清理由，按公司背景起草，人工批准后才发送，发送失败会明确报错。" />
+<meta property="og:title" content="AI 匹配买家｜AI 海外拓客 CRM · DockJoy" />
+<meta property="og:description" content="用 AI 判断产品与海外买家需求是否匹配，先筛出更值得联系的人；AI 匹配与发信规划中，当前开放候选审核与台账。" />
 <meta property="og:image" content="https://xiaoke695-cloud.github.io/dockjoy-site/assets/img/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="DockJoy · 先审核，再发送。" />
+<meta property="og:image:alt" content="DockJoy · AI 匹配买家，审核后发送。" />
 <meta property="og:locale" content="zh_CN" />
 <meta property="og:locale:alternate" content="en_US" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="产品功能｜候选审核、评分、起草、发送 · DockJoy" />
-<meta name="twitter:description" content="从待审核区到发送台账：候选先审核再入库，规则评分写清理由，按公司背景起草，人工批准后才发送，发送失败会明确报错。" />
+<meta name="twitter:title" content="AI 匹配买家｜AI 海外拓客 CRM · DockJoy" />
+<meta name="twitter:description" content="用 AI 判断产品与海外买家需求是否匹配，先筛出更值得联系的人；AI 匹配与发信规划中，当前开放候选审核与台账。" />
 <meta name="twitter:image" content="https://xiaoke695-cloud.github.io/dockjoy-site/assets/img/og.png" />
 </head>
 <body>
@@ -50,12 +50,27 @@
 <section class="page-hero">
   <div class="container">
     <div class="crumb"><a href="index.html">首页</a> / 产品</div>
-    <h1>一条可控的获客流水线</h1>
-    <p>从候选到发送，每个环节都能停下来看清楚。没有黑盒，也没有“发出去再说”。</p>
+    <h1>AI 匹配，先筛买家</h1>
+    <p>用 AI 判断你的产品与海外买家需求是否匹配，先筛出更值得联系的人；发送前仍然保留人工审核。</p>
+    <p class="page-note">当前 V1 内测：AI 匹配与邮件发送尚未接入；以下为产品规划与现有审核链路。</p>
   </div>
 </section>
 
 <main>
+  <section class="section" style="padding-bottom:0">
+    <div class="container">
+      <p class="eyebrow">AI 匹配 · 规划中</p>
+      <h2>先筛买家，再进入审核</h2>
+      <p style="margin-bottom:26px">AI 先按产品与买家需求筛一遍，把更值得联系的人放到前面；是否联系、发给谁，仍然由人决定。</p>
+      <div class="grid-3">
+        <div class="pain"><div class="n">01</div><h3>产品画像</h3><p>把产品品类、规格、价格带、目标市场整理成可匹配的产品画像。</p></div>
+        <div class="pain"><div class="n">02</div><h3>买家需求</h3><p>从公开信息判断采购品类、区域、规模与需求信号。</p></div>
+        <div class="pain"><div class="n">03</div><h3>匹配分与理由</h3><p>给出优先级和匹配理由，再交给人工确认。</p></div>
+      </div>
+      <p class="page-note" style="margin-top:22px;max-width:62em">AI 匹配与邮件发送尚未接入，当前版本先开放候选审核与台账。</p>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="feature-grid">
@@ -67,7 +82,7 @@
         <div class="feature">
           <span class="tag">评分</span>
           <h3>分数 + 理由</h3>
-          <p>按行业、规模、地区等字段打分，并写清楚为什么给这个分。分数是规则算的，不假装是 AI 判断。</p>
+          <p>按行业、规模、地区等字段打分，并写清楚为什么给这个分。当前是规则评分；AI 匹配接入后替换为模型评分。</p>
         </div>
         <div class="feature">
           <span class="tag">起草</span>
@@ -80,9 +95,9 @@
           <p>草稿必须有人点过“批准”才进发送队列；不合适的人直接跳过；批准前可以改文案。</p>
         </div>
         <div class="feature">
-          <span class="tag">发送</span>
+          <span class="tag">发送 · 待接入</span>
           <h3>Gmail SMTP / Resend</h3>
-          <p>凭据配置在服务端环境变量里，不放在浏览器；发送失败会明确报错，不伪造“已发送”。</p>
+          <p>Gmail SMTP / Resend 尚未接入；当前点发送会明确报错，不伪造已发送。</p>
         </div>
         <div class="feature">
           <span class="tag">台账</span>

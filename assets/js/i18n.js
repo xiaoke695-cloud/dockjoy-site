@@ -35,7 +35,47 @@
     "98 家待审核": "98 pending",
     "98 家里 51 家在中部（彰化 29、台中 20），北部 35 家；地推和外联可以按集群打。": "51 of 98 are in central Taiwan (Changhua 29, Taichung 20) and 35 in the north — go-to-market can be grouped by cluster.",
     "API / 私有化": "API / self-hosted",
+    "AI 海外拓客 CRM · V1 内测": "AI overseas lead-gen CRM · V1 beta",
+    "AI 先筛买家，再联系。": "AI screens the buyers. Then you reach out.",
+    "DockJoy 用 AI 匹配你的产品与海外买家需求，先筛出更值得联系的人；邮件发送前保留人工审核，发出去的每一封你都看过。": "DockJoy uses AI to match your products with overseas buyer demand, so you contact the most relevant people first. Every email still goes through human review before it is sent.",
+    "当前 V1 内测：AI 匹配与邮件发送尚未接入 · 已有 98 家候选审核试点": "V1 beta: AI matching and email sending are not connected yet · 98 candidate reviews already piloted",
+    "AI 匹配 · 示意": "AI matching · preview",
+    "AI 匹配 · 规划中": "AI matching · planned",
+    "规划中": "Planned",
+    "CNC · 台中市": "CNC · Taichung",
+    "CNC · 彰化縣": "CNC · Changhua County",
+    "CNC · 新北市": "CNC · New Taipei City",
+    "匹配理由：产品品类与加工能力吻合": "Why: product category matches their machining capability",
+    "界面示意": "UI preview",
+    "AI 匹配尚未接入，此图仅示意匹配结果": "AI matching is not connected yet; this panel is a preview only.",
+    "先让 AI 筛一遍，再进入人工审核": "Let AI screen first, then review",
+    "AI 先按产品与买家需求筛一遍，把更值得联系的人放到前面；是否联系、发给谁，仍然由人决定。": "AI ranks buyers by product-demand fit and puts the most relevant ones first. A human still decides who to contact and what to send.",
+    "产品画像": "Product profile",
+    "买家需求": "Buyer demand",
+    "匹配分与理由": "Fit score and reasons",
+    "把产品品类、规格、价格带、目标市场整理成可匹配的产品画像。": "Turn category, specs, price range and target markets into a matchable product profile.",
+    "从公开信息判断采购品类、区域、规模与需求信号。": "Read public signals to infer purchasing category, region, size and demand.",
+    "给出优先级和匹配理由，再交给人工确认。": "Rank buyers with reasons, then hand them to a human for review.",
+    "AI 匹配与邮件发送尚未接入，当前版本先开放候选审核与台账。": "AI matching and email sending are not connected yet. This version opens candidate review and the ledger first.",
+    "AI 匹配": "AI matching",
+    "按产品与买家需求先筛一遍（规划中）": "Screen by product-buyer fit first (planned)",
+    "人工确认候选，再进客户库": "A human confirms candidates before they enter the CRM",
+    "按公司背景写开发信": "Draft outreach from the company context",
+    "批准才发，记录留痕": "Nothing sends without approval; every send is logged",
+    "AI 匹配，先筛买家": "AI matching, screen buyers first",
+    "用 AI 判断你的产品与海外买家需求是否匹配，先筛出更值得联系的人；发送前仍然保留人工审核。": "Use AI to judge whether your product fits an overseas buyer's demand, so you contact the most relevant people first. Human review still stays before sending.",
+    "当前 V1 内测：AI 匹配与邮件发送尚未接入；以下为产品规划与现有审核链路。": "V1 beta: AI matching and email sending are not connected yet. Below are the planned capability and the live review workflow.",
+    "AI 匹配（规划中）": "AI matching (planned)",
+    "AI 匹配怎么工作": "How AI matching will work",
+    "先筛买家，再进入审核": "Screen buyers first, then review",
+    "AI 先按产品与买家需求筛一遍，把更值得联系的人放到前面；是否联系、发给谁，仍然由人决定。": "AI ranks buyers by product-demand fit and puts the most relevant first. A human still decides who to contact and what to send.",
+    "当前是规则评分；AI 匹配接入后替换为模型评分。": "Scoring is rule-based for now; model scoring will replace it once AI matching is connected.",
+    "发送 · 待接入": "Sending · not connected",
+    "Gmail SMTP / Resend 尚未接入；当前点发送会明确报错，不伪造已发送。": "Gmail SMTP / Resend are not connected; sending fails clearly instead of faking a send.",
+    "按行业、规模、地区等字段打分，并写清楚为什么给这个分。当前是规则评分；AI 匹配接入后替换为模型评分。": "Scored on industry, size and region, with the reason written down. Scoring is rule-based for now; model scoring will replace it once AI matching is connected.",
     "DockJoy · 先审核，再发送": "DockJoy · review first, then send",
+    "AI 海外拓客 CRM｜AI 匹配买家，审核后发送 · DockJoy": "AI overseas lead-gen CRM — AI buyer matching, review before send · DockJoy",
+    "AI 匹配买家｜AI 海外拓客 CRM · DockJoy": "AI buyer matching — AI overseas lead-gen CRM · DockJoy",
     "外贸获客 CRM｜先审核，再发送 · DockJoy": "Export lead-gen CRM — review first, then send · DockJoy",
     "产品功能｜候选审核、评分、起草、发送 · DockJoy": "Product — review, score, draft, send · DockJoy",
     "解决方案｜外贸团队、制造工厂、内贸转出口 · DockJoy": "Solutions for export teams, manufacturers and first-time exporters · DockJoy",
@@ -370,6 +410,7 @@
   function apply(next) {
     lang = next;
     document.documentElement.setAttribute("lang", next === "en" ? "en" : "zh-CN");
+    updateBetaBar();
     if (titleEl) titleEl.textContent = next === "en" ? (DICT[titleZh.trim()] || titleZh) : titleZh;
     if (next === "en") {
       walk(document.body, translateNode);
@@ -398,6 +439,24 @@
     updateButtons();
   }
 
+  function ensureBetaBar() {
+    if (document.getElementById("betaBar")) return;
+    const bar = document.createElement("div");
+    bar.id = "betaBar";
+    bar.className = "beta-bar";
+    document.body.classList.add("has-beta");
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+
+  function updateBetaBar() {
+    const bar = document.getElementById("betaBar");
+    if (!bar) return;
+    bar.innerHTML =
+      lang === "en"
+        ? "<b>V1 beta:</b> AI matching and email sending are not connected yet. Candidate review and ledger are live."
+        : "<b>V1 内测：</b>AI 匹配与邮件发送尚未接入，当前开放候选审核与台账。";
+  }
+
   function updateButtons() {
     document.querySelectorAll("[data-lang]").forEach((b) => {
       const on = b.getAttribute("data-lang") === lang;
@@ -408,6 +467,7 @@
   }
 
   function mount() {
+    ensureBetaBar();
     const saved = localStorage.getItem("dockjoy_site_lang");
     apply(saved === "en" ? "en" : "zh");
     const actions = document.querySelector(".nav-actions");
